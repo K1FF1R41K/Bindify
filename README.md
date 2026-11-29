@@ -1,2 +1,2 @@
 # SpotifyToast
-Spotify Keybinder w/ GUI
+Spotify Keybinder w/ GUI Local + Premuim
