@@ -4,7 +4,7 @@
 
 <img width="1938" height="812" alt="image" src="https://github.com/user-attachments/assets/cd7e6b94-c267-4b5d-9993-eb476051f1a8" />
 
-ㅤㅤ ㅤㅤㅤㅤ  ㅤㅤ ㅤㅤ ㅤㅤㅤㅤ  ㅤㅤ ㅤㅤ ㅤㅤㅤㅤ  ㅤ**Скачать:** [последнию версию](https://github.com/K1FF1R41K/Bindify/releases/latest)
+**Скачать:** [последнию версию](https://github.com/K1FF1R41K/Bindify/releases/latest)
 
 ### Возможности
 
