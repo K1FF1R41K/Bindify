@@ -1,6 +1,6 @@
 # 🎵 Bindify
 
-**Bindify** — легкий додаток для Windows, який керує Spotify за допомогою глобальних гарячих клавіш і кнопок миші. 🎧 Перемикайте треки, ставте паузу та змінюйте гучність, не відкриваючи Spotify, а поточний трек показується в сповіщеннях і у вашому профілі Discord.
+**Bindify** — легкий додаток для Windows, який керує Spotify за допомогою глобальних гарячих клавіш і кнопок миші. 🎧 Перемикайте треки, ставте паузу та змінюйте гучність, не відкриваючи Spotify.
 
 [![Русский](https://img.shields.io/badge/Русский-6e7781?style=for-the-badge)](README.md)
 [![English](https://img.shields.io/badge/English-6e7781?style=for-the-badge)](README.en.md)
