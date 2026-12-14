@@ -2,7 +2,11 @@
 
 **Bindify** - лёгкое приложение для Windows, которое управляет Spotify глобальными горячими клавишами и кнопками мыши. 🎧 Переключайте треки, ставьте паузу и меняйте громкость, не открывая Spotify.
 
-[![Русский](https://img.shields.io/badge/Русский-6e7781?style=for-the-badge)](README.md) [![English](https://img.shields.io/badge/English-2ea44f?style=for-the-badge)](README.en.md) [![Polski](https://img.shields.io/badge/Polski-6e7781?style=for-the-badge)](README.pl.md) [![Deutsch](https://img.shields.io/badge/Deutsch-6e7781?style=for-the-badge)](README.de.md) [![Українська](https://img.shields.io/badge/Українська-6e7781?style=for-the-badge)](README.uk.md)
+[![Русский](https://img.shields.io/badge/Русский-2ea44f?style=for-the-badge)](README.ru.md)
+[![English](https://img.shields.io/badge/English-6e7781?style=for-the-badge)](README.en.md)
+[![Deutsch](https://img.shields.io/badge/Deutsch-6e7781?style=for-the-badge)](README.de.md)
+[![Polski](https://img.shields.io/badge/Polski-6e7781?style=for-the-badge)](README.pl.md)
+[![Українська](https://img.shields.io/badge/Українська-6e7781?style=for-the-badge)](README.uk.md)
 
 <img width="1938" height="812" alt="image" src="https://github.com/user-attachments/assets/cd7e6b94-c267-4b5d-9993-eb476051f1a8" />
 
