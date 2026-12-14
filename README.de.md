@@ -1,6 +1,6 @@
 # 🎵 Bindify
 
-**Bindify** ist eine leichte Windows-App, die Spotify über globale Hotkeys und Maustasten steuert. 🎧 Wechsle Titel, pausiere und ändere die Lautstärke, ohne Spotify zu öffnen – der aktuelle Titel wird in Benachrichtigungen und in deinem Discord-Profil angezeigt.
+**Bindify** ist eine leichte Windows-App, die Spotify über globale Hotkeys und Maustasten steuert. 🎧 Wechsle Titel, pausiere und ändere die Lautstärke, ohne Spotify.
 
 [![Русский](https://img.shields.io/badge/Русский-6e7781?style=for-the-badge)](README.md)
 [![English](https://img.shields.io/badge/English-6e7781?style=for-the-badge)](README.md)
