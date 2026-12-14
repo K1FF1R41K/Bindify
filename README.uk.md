@@ -51,4 +51,4 @@
 
 ## 👤 Автор
 
-**K1FF1R41K** — [GitHub: K1FF1R41K/Bindify](https://github.com/K1FF1R41K/Bindify)
+**K1FF1R41K** — [K1FF1R41K/Bindify](https://github.com/K1FF1R41K/Bindify)
