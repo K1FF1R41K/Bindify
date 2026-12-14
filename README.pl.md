@@ -1,6 +1,6 @@
 # 🎵 Bindify
 
-**Bindify** to lekkie narzędzie dla Windows, które kontroluje Spotify za pomocą globalnych skrótów klawiszowych i przycisków myszy. 🎧 Przełączaj utwory, pauzuj i zmieniaj głośność bez otwierania Spotify, a bieżący utwór wyświetla się w powiadomieniach i w Twoim profilu Discord.
+**Bindify** to lekkie narzędzie dla Windows, które kontroluje Spotify za pomocą globalnych skrótów klawiszowych i przycisków myszy. 🎧 Przełączaj utwory, pauzuj i zmieniaj głośność bez otwierania Spotify.
 
 [![Русский](https://img.shields.io/badge/Русский-6e7781?style=for-the-badge)](README.ru.md)
 [![English](https://img.shields.io/badge/English-6e7781?style=for-the-badge)](README.en.md)
