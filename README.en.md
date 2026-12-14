@@ -3,9 +3,9 @@
 **Bindify** is a lightweight Windows app that controls Spotify with global hotkeys and mouse buttons. 🎧 Switch tracks, pause, and change volume without opening Spotify, while the current track is shown in notifications and on your Discord profile.
 
 [![Русский](https://img.shields.io/badge/Русский-6e7781?style=for-the-badge)](README.md)
-[![English](https://img.shields.io/badge/English-2ea44f?style=for-the-badge)](README.en.md)
-[![Polski](https://img.shields.io/badge/Polski-6e7781?style=for-the-badge)](README.pl.md)
+[![English](https://img.shields.io/badge/English-2ea44f?style=for-the-badge)](README.md)
 [![Deutsch](https://img.shields.io/badge/Deutsch-6e7781?style=for-the-badge)](README.de.md)
+[![Polski](https://img.shields.io/badge/Polski-6e7781?style=for-the-badge)](README.pl.md)
 [![Українська](https://img.shields.io/badge/Українська-6e7781?style=for-the-badge)](README.uk.md)
 
 <img width="1938" height="812" alt="image" src="https://github.com/user-attachments/assets/cd7e6b94-c267-4b5d-9993-eb476051f1a8" />
